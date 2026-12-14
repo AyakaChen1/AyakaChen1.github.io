@@ -1,0 +1,11 @@
+/* ZCOOL XiaoWei — subset to the Chinese glyphs actually used by SUNTHREAD (SIL OFL 1.1).
+ * U+56DE (回) is excluded because the source font's glyph is a solid block; the
+ * 'SUNTHREAD Hanzi' face (public/fonts/fonts.css) supplies a Noto Serif SC 回. */
+@font-face {
+  font-family: 'ZCOOL XiaoWei';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/zcool-subset.woff2') format('woff2');
+  unicode-range: U+0-56DD, U+56DF-10FFFF;
+}
